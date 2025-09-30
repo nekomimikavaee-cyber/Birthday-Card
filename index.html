@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>🎂🎀</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>สุขสันต์วันเกิด 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Prompt", sans-serif;
+      background: #fff5f5;
+      text-align: center;
+    }
+    section {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    img {
+      max-width: 300px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      border: none;
+      background: #ff6b81;
+      color: white;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover { background: #ff4757; }
+
+    /* เค้ก + ไฟ */
+    .cake-container { position: relative; display: inline-block; }
+    .flame {
+      position: absolute;
+      top: 15%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 15px;
+      height: 30px;
+      background: radial-gradient(ellipse at center, yellow 0%, orange 60%, transparent 100%);
+      border-radius: 50%;
+      animation: flicker 0.2s infinite alternate;
+      opacity: 1;
+    }
+    @keyframes flicker {
+      from { transform: translateX(-50%) scaleY(1); }
+      to { transform: translateX(-50%) scaleY(1.2); }
+    }
+    .flame.out { animation: fadeOut 1s forwards; }
+    @keyframes fadeOut {
+      from { opacity: 1; transform: translateX(-50%) scale(1); }
+      to { opacity: 0; transform: translateX(-50%) scale(0.2); }
+    }
+
+    /* ข้อความทีละบรรทัด */
+    #message p {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease;
+      font-size: 20px;
+      margin: 10px 0;
+    }
+    #message p.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #hint {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #666;
+      opacity: 0.7;
+    }
+
+    /* Scroll hint */
+    #scrollHint {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 10px;
+      animation: blink 1.5s infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Step 1: เค้ก -->
+  <section id="cake">
+    <h2>สุขสันต์วันเกิด 🎂</h2>
+    <div class="cake-container">
+      <img src="https://i.ibb.co/8n0y4JBj/2147-20250930143819.png" alt="เค้กวันเกิด">
+      <div id="flame" class="flame"></div>
+    </div>
+    <button onclick="blowCandle()">เป่าเค้ก !</button>
+  </section>
+
+  <!-- Step 2: จดหมาย -->
+  <section id="letter" style="display:none;">
+    <h3>มีจดหมายถึงเธอนะ 💌</h3>
+    <img src="https://i.ibb.co/rKghNYVt/IMG-2263.jpg" alt="จดหมาย">
+    <button onclick="goToMessage()">เปิดอ่านสิ !</button>
+  </section>
+
+  <!-- Step 3: ข้อความทีละบรรทัด -->
+  <section id="message" style="display:none; flex-direction: column;">
+    <div id="lines">
+      <p>สุขสันต์วันเกิดน้า</p>
+      <p>ถึงแม้เวลาตอนนี้เราจะมีชีวิตเป็นของตัวเอง และมีสังคมรอบตัวใหม่ๆกันแล้ว</p>
+      <p>และไม่ได้เจอกันนาน แต่ว่า ไม่ว่าอนาคตจะเป็นแบบไหน เราสองคนยังจะเป็นแบบนี้มั้ย หรือเปลี่ยนไปรึเปล่า</p>
+      <p>แต่อยากจะบอกว่า รู้สึกแฮปปี้มากๆ ที่ครั้งนึงเราได้สนิทกัน</p>
+      <p>ในวันพิเศษของปีนี้ อยากจะขอให้ชีวิตเต็มไปด้วยความสุขเจอคนรอบข้างดีๆ ที่ซื่อสัตย์ จริงใจ และคอยอยู่ข้างๆในวันที่ไม่เอนจอย</p>
+      <p>เจอคนที่ทำให้หัวเราะได้แม้วันที่เหนื่อยที่สุด และเจอคนที่เข้าใจโดยไม่ต้องอธิบายมากหรือเสียสุขภาพจิต</p>
+      <p>ขอให้ได้เจอเรื่องดีๆ แบบไม่คาดคิด เจอความรักในหลายรูปแบบ ความสัมพันธ์ที่ทำให้รู้สึกว่าตัวเองมีค่ามาก ๆ</p>
+      <p>ขอให้ทุกก้าวในชีวิตเต็มไปด้วยความสำเร็จและความภูมิใจในตัวเอง</p>
+      <p>ขอให้เป็นปีที่ดี สุขภาพแข็งแรง ได้ใช้ชีวิตตามที่ต้องการ มีความสุขล้นๆไปเลยนะ</p>
+    </div>
+    <div id="hint">✨ แตะหน้าจอเพื่ออ่านข้อความถัดไป ✨</div>
+    <button id="nextBtn" style="display:none;" onclick="goToFinal()">ต่อไป</button>
+  </section>
+
+  <!-- Step 4: รูปภาพ -->
+  <section id="final" style="display:none;">
+    <img src="https://i.ibb.co/5xtgq5Ld/2149-20250930152001.png" alt="รูปสุดท้าย">
+    <button onclick="showEnding()">See All 🎬</button>
+  </section>
+
+  <!-- Ending Page -->
+  <div id="ending" style="display:none; padding:40px 20px;">
+    <div id="scrollHint">Scroll down ⬇</div>
+    <section>
+      <div class="cake-container">
+        <img src="https://i.ibb.co/8n0y4JBj/2147-20250930143819.png" alt="เค้กวันเกิด">
+        <div class="flame"></div>
+      </div>
+    </section>
+    <section>
+      <img src="https://i.ibb.co/rKghNYVt/IMG-2263.jpg" alt="จดหมาย">
+    </section>
+    <section>
+      <div style="max-width:700px; text-align:left; margin:auto; font-size:20px; line-height:1.8;">
+        <p>สุขสันต์วันเกิดน้า</p>
+        <p>ถึงแม้เวลาตอนนี้เราจะมีชีวิตเป็นของตัวเอง และมีสังคมรอบตัวใหม่ๆกันแล้ว</p>
+        <p>และไม่ได้เจอกันนาน แต่ว่า ไม่ว่าอนาคตจะเป็นแบบไหน เราสองคนยังจะเป็นแบบนี้มั้ย หรือเปลี่ยนไปรึเปล่า</p>
+        <p>แต่อยากจะบอกว่า รู้สึกแฮปปี้มากๆ ที่ครั้งนึงเราได้สนิทกัน</p>
+        <p>ในวันพิเศษของปีนี้ อยากจะขอให้ชีวิตเต็มไปด้วยความสุขเจอคนรอบข้างดีๆ ที่ซื่อสัตย์ จริงใจ และคอยอยู่ข้างๆในวันที่ไม่เอนจอย</p>
+        <p>เจอคนที่ทำให้หัวเราะได้แม้วันที่เหนื่อยที่สุด และเจอคนที่เข้าใจโดยไม่ต้องอธิบายมากหรือเสียสุขภาพจิต</p>
+        <p>ขอให้ได้เจอเรื่องดีๆ แบบไม่คาดคิด เจอความรักในหลายรูปแบบ ความสัมพันธ์ที่ทำให้รู้สึกว่าตัวเองมีค่ามาก ๆ</p>
+        <p>ขอให้ทุกก้าวในชีวิตเต็มไปด้วยความสำเร็จและความภูมิใจในตัวเอง</p>
+        <p>ขอให้เป็นปีที่ดี สุขภาพแข็งแรง ได้ใช้ชีวิตตามที่ต้องการ มีความสุขล้นๆไปเลยนะ</p>
+      </div>
+    </section>
+    <section>
+      <img src="https://i.ibb.co/5xtgq5Ld/2149-20250930152001.png" alt="รูปสุดท้าย">
+    </section>
+    <section>
+      <button onclick="restart()">Play Again 🔄</button>
+    </section>
+  </div>
+
+  <!-- เสียงเป่าเทียน -->
+  <audio id="blowSound" src="https://www.soundjay.com/human/sounds/blowing-candles-1.mp3" preload="auto"></audio>
+
+  <script>
+    function blowCandle() {
+      const flame = document.getElementById("flame");
+      const sound = document.getElementById("blowSound");
+      sound.currentTime = 0;
+      sound.play();
+      flame.classList.add("out");
+      setTimeout(() => {
+        document.getElementById("cake").style.display = "none";
+        document.getElementById("letter").style.display = "flex";
+      }, 1200);
+    }
+
+    function goToMessage() {
+      document.getElementById("letter").style.display = "none";
+      document.getElementById("message").style.display = "flex";
+
+      let lines = document.querySelectorAll("#lines p");
+      let index = 0;
+      const nextBtn = document.getElementById("nextBtn");
+      const showLine = () => {
+        if (index < lines.length) {
+          lines[index].classList.add("show");
+          index++;
+          if (index === lines.length) {
+            setTimeout(() => nextBtn.style.display = "inline-block", 600);
+          }
+        }
+      };
+      document.getElementById("message").addEventListener("click", showLine);
+      showLine();
+    }
+
+    function goToFinal() {
+      document.getElementById("message").style.display = "none";
+      document.getElementById("final").style.display = "flex";
+    }
+
+    function showEnding() {
+      document.getElementById("final").style.display = "none";
+      document.getElementById("ending").style.display = "block";
+      window.scrollTo({top: 0, behavior: "smooth"});
+    }
+
+    function restart() {
+      document.getElementById("ending").style.display = "none";
+      document.getElementById("cake").style.display = "flex";
+      document.getElementById("flame").classList.remove("out");
+
+      document.querySelectorAll("#lines p").forEach(p => p.classList.remove("show"));
+      document.getElementById("nextBtn").style.display = "none";
+
+      window.scrollTo({top: 0, behavior: "smooth"});
+    }
+  </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
